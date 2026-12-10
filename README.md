@@ -15,8 +15,6 @@ A heritage food brand website, recreated and adapted by Zyberlane.
 
 ---
 
-![Project Preview](./assets/cover.webp)
-
 ## Overview
 
 Rasvi Foods is a heritage food brand website: an intro, a five-jar orbit carousel, product pages with a photographic turn, ingredient scenes, a gallery, a flavour marquee and a closing footer. Shop and order controls open a demo notice; there is no cart, payment, account or order form, and no personal data is collected.
